@@ -1,0 +1,92 @@
+############################################
+# Unity generated folders
+############################################
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+############################################
+# Visual Studio / Rider / IDE
+############################################
+.vs/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+
+############################################
+# OS generated
+############################################
+.DS_Store
+Thumbs.db
+
+############################################
+# Unity Addressables / cache
+############################################
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+
+############################################
+# XR / HoloLens / UWP build outputs
+############################################
+*.appx
+*.appxbundle
+*.msix
+*.msixbundle
+*.pri
+*.dll
+*.exe
+
+############################################
+# NuGet / packages cache
+############################################
+*.nupkg
+Packages/packages-lock.json
+
+############################################
+# Crash / debug / large binary dumps
+############################################
+*.log
+*.dmp
+*.bak
+*.backup
+
+############################################
+# Large binary debug files (CRITICAL)
+############################################
+*.pdb
+*.mdb
+*.db
+
+############################################
+# Specific build folders (your case protection)
+############################################
+Build/
+Build*/
+build*/
+build*/bin/
+build*/obj/
+
+############################################
+# VS Database files (your error source)
+############################################
+*.VC.db
+*.VC.opendb
+Browse.VC.db
+ipch/
+
+############################################
+# Optional: Unity cache server
+############################################
+UnityCache/
